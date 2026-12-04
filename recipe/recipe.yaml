@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: ufs2arco
-  version: "0.19.2"
+  version: "0.20.0"
   # Default nompi to "mpi" unless specified otherwise
   nompi: ${{ nompi | default("mpi") }}
   with_mpi: ${{ nompi == "mpi" }}
@@ -19,7 +19,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/ufs2arco-${{ version }}.tar.gz
-  sha256: 7c2b03a04e9037360dc5dab6368171c9718adeeb9e64e8457fae4f65deeddc8b
+  sha256: 1d8024a1696f039f7c9a2cf9d724aea73ecb117183476fac64850dea298d7f17
 
 build:
   number: ${{ build_number }}
